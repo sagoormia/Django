@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block title %}Join Meet{% endblock %}
+
+{% block content %}
+<h3>Join Meeting</h3>
+
+<form method="post" class="card p-4 shadow-sm">
+    {% csrf_token %}
+
+    <div class="mb-3">
+        <label>Join Code</label>
+        <input type="text" name="join_link" class="form-control" required>
+    </div>
+
+    <button class="btn btn-primary">Join</button>
+</form>
+{% endblock %}
